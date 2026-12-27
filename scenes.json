@@ -493,7 +493,7 @@
     "road-trip-done": {
         "title": "At the Reunion",
         "text": "Your family makes it! After almost two days on the road & many events, it's finally time to enjoy your winter break!",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "first-night-at-reunion"
@@ -503,7 +503,7 @@
     "first-night-at-reunion": {
         "title": "At the Reunion",
         "text": "You go to bed, ready to enjoy this reunion!",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-night-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "foreshadowing-2"
@@ -513,7 +513,7 @@
     "foreshadowing-2": {
         "title": "Middle of the Night",
         "text": "You wake up in the middle of the night. When you open your eyes, you see the following message written on a paper: 'Danger is coming to Winter. I don't know how Steve the Terrible will attack, but only you can save Winter. Good luck, young one, as the hope of the Schneeflocke Dynasty depends on you.' You're confused, so you keep the paper somewhere safe and go back to bed.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-night-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "response-to-paper-1"
@@ -523,7 +523,7 @@
     "response-to-paper-1": {
         "title": "The Mysterious Paper",
         "text": "When you wake up, you remember the paper. What do you do about it?",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Ignore It",
             "nextState": "you-never-cared-to-learn-1"
@@ -539,7 +539,7 @@
     "you-never-cared-to-learn-1": {
         "title": "Ending: The Incurious Mind",
         "text": "You never cared to learn about the Schneeflocke Dynasty, about Winter, about Steve the Terrible. The paper left your memory, and the rest of your break went on like normal.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "you-never-cared-to-learn-2"
@@ -569,7 +569,7 @@
     "response-to-paper-2": {
         "title": "The Mysterious Paper",
         "text": "You have decided to tell someone about it, but who do you trust?",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Your Parents",
             "nextState": "parents-response-to-paper"
@@ -585,7 +585,7 @@
     "own-response-to-paper": {
         "title": "The Mysterious Paper",
         "text": "You figure out there are two people, Winter & Steve. There's also a dynasty that meanas Snowflake in German. You decide you need to talk to another person.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "response-to-paper-2"
@@ -595,7 +595,7 @@
     "parents-response-to-paper": {
         "title": "The Mysterious Paper",
         "text": "Your parents just shrug and tell it was probably a prank from a family member, likely Cousin Nick.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Go to Your Grandparents",
             "nextState": "grandparents-response-to-paper-1"
@@ -605,7 +605,7 @@
     "siblings-response-to-paper": {
         "title": "The Mysterious Paper",
         "text": "Your siblings laugh and say, 'You got tricked by Cousin Nick!'",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Go to Your Parents",
             "nextState": "parents-response-to-paper"
@@ -618,7 +618,7 @@
     "grandparents-response-to-paper-1": {
         "title": "The Mysterious Paper",
         "text": "Your grandparents say, 'It's a long story... do you want to hear it?'",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Yes",
             "nextState": "grandparents-response-to-paper-2"
@@ -631,7 +631,7 @@
     "grandparents-response-to-paper-2": {
         "title": "The Mysterious Paper",
         "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve I once ruled, and he wanted to own Schneeflocke's riches. Queen Winter I, ruling at the time, had to defend the land.'",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "grandparents-response-to-paper-3"
@@ -641,7 +641,7 @@
     "grandparents-response-to-paper-3": {
         "title": "The Mysterious Paper",
         "text": "'Queen Winter used neo-winter battle tactics in order to scare Steve's army away. Since then, the Steves have sought revenge. It was once predicted that Steve XIII would be Steve the Terrible, and be a threat to the winter dynasty.'",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "grandparents-response-to-paper-4"
@@ -651,7 +651,7 @@
     "grandparents-response-to-paper-4": {
         "title": "The Mysterious Paper",
         "text": "'But in the end it's all a story, and that probably won't ever be useful. Who knows if it's true or not?'",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "grandparents-response-to-paper-5"
@@ -661,7 +661,7 @@
     "grandparents-response-to-paper-5": {
         "title": "The Mysterious Paper",
         "text": "You thank your grandparents for the story. You have a good idea of what the paper might be about, but you conclude that oyu'll wait for another sign to decide the paper's legitimacy.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "snowball-fight-planning-1"
@@ -789,7 +789,7 @@
     "you-gave-up-2": {
         "title": "Ending: Lack of Perseverance",
         "text": "Everything goes on like normal, except for the fact you wonder what would've happened if you persevered.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "you-gave-up-3"
@@ -799,7 +799,7 @@
     "you-gave-up-3": {
         "title": "Ending: Lack of Perseverance",
         "text": "On Christmas Eve, in an envelope, holds the truth of what would've happened if you just kept going. But the opportunity was wasted... ",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{ 
             "label": "Continue",
             "nextState": "time-travel-possibility"
@@ -838,18 +838,21 @@
     },
     "overhearing-1": {
         "title": "Eavesdropping",
-        "text": "After lunch, you overhear a conversation about you. As you heard the word Schneeflocke, you decide to listen in.",
-        "theme": "reunion-main-theme",
+        "text": "After lunch, you overhear a conversation about you. Do you listen in?",
+        "theme": "reunion-day-theme",
         "choices": [{
-            "label": "Continue",
+            "label": "Yes",
             "nextState": "overhearing-2"
+        }, {
+            "label": "Yes",
+            "nextState": "conversation-1"
         }],
         "time": ["Monday", "December", "21st", "1:12", "PM"]
     },
     "overhearing-2": {
         "title": "Eavesdropping",
         "text": "'He's a Schneeflocke,' said a voice. 'So you're saying he could stop Steve and protect the dynasty,' said another. 'Exactly,' said the first voice.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "overhearing-3"
@@ -859,7 +862,7 @@
     "overhearing-3": {
         "title": "Eavesdropping",
         "text": "The second voice said, 'And why would he believe you, someone he's never met before today?' The first voice replied, 'Don't worry about it, he'll believe me.'",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "overhearing-4"
@@ -869,11 +872,219 @@
     "overhearing-4": {
         "title": "Eavesdropping",
         "text": "You hide as two people leave the room. You recognize one as your grandma, and you figure out that the other, thanks to your grandma's clue, is Liz.",
-        "theme": "reunion-main-theme",
+        "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
             "nextState": ""
         }],
         "time": ["Monday", "December", "21st", "1:16", "PM"]
+    },
+    "conversation-1": {
+        "title": "The Conversation with Liz",
+        "text": "Not long after, Liz comes up to you and claims that you are a Schneeflocke. What do you do?",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Believe Her",
+            "nextState": "conversation-3"
+        }, {
+            "label": "Question Her",
+            "nextState": "conversation-2"
+        }, {
+            "label": "Don't Believe Her",
+            "nextState": "the-unadventurous-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:47", "PM"]
+    },
+    "the-unadventurous-1": {
+        "title": "The Conversation with Liz",
+        "text": "You state that you don't believe her. She then quietly says 'Ok' before leaving you.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-unadventurous-2"
+        }],
+        "time": ["Monday", "December", "21st", "1:49", "PM"]
+    },
+    "the-unadventurous-2": {
+        "title": "Ending: The Unadventurous",
+        "text": "As you struggle to fall asleep on Christmas Eve, you notice you haven't seen Liz since the conversation. You think about what could've happened if you were just a little bit more adventurous.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Thursday", "December", "24th", "9:54", "PM"]
+    },
+    "conversation-2": {
+        "title": "The Conversation with Liz",
+        "text": "Liz replies, 'You know about the paper. You are the only hope to stopping Steve.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Believe Her",
+            "nextState": "conversation-2"
+        }, {
+            "label": "Don't Believe Her",
+            "nextState": "the-unadventurous-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:48", "PM"]
+    },
+    "conversation-3": {
+        "title": "The Conversation with Liz",
+        "text": "Liz says, 'Meet me tomorrow at 5:00 AM in the yard. Bring only what you'll need for the next few days.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "doubts-about-conversation-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:49", "PM"]
+    },
+    "doubts-about-conversation-1": {
+        "title": "The Night Before",
+        "text": "You think about the conversation as you lie down in bed.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "doubts-about-conversation-2"
+        }],
+        "time": ["Monday", "December", "21st", "9:49", "PM"]
+    },
+    "doubts-about-conversation-2": {
+        "title": "The Night Before",
+        "text": "You note that a rational person would not follow Liz's shady instructions. You note Liz could be trying to get revenge on you for the snowball fight. However, the mystery behind all of this intrigues you. Ruling out blindly listening to Liz, what do you do?",
+        "theme": "reunion-night-theme",
+        "choices": [ {
+            "label": "Listen but Have a Plan B",
+            "nextState": "doubts-about-conversation-3"
+        }, {
+            "label": "Don't Listen to Liz",
+            "nextState": "the-unadventurous-2"
+        }],
+        "time": ["Monday", "December", "21st", "9:49", "PM"]
+    },
+    "doubts-about-conversation-3": {
+        "title": "The Night Before",
+        "text": "You decide to put out cameras in the yard that'll display on every device around if you press a button on your homemade remote. You also create small stocks of snowballs hidden in the bushes. Before going to bed, you scan the area for any dangers.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-1"
+        }],
+        "time": ["Monday", "December", "21st", "11:28", "PM"]
+    },
+    "welcome-to-schneeflocke-1": {
+        "title": "Welcome to Schneeflocke",
+        "text": "You sneak out at 4:45 AM, in order to be more careful, and recheck that your plans will work.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-2"
+        }],
+        "time": ["Tuesday", "December", "22nd", "4:45", "AM"]
+    },
+    "welcome-to-schneeflocke-2": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Liz comes out and unlocks the old shed. Then, she starts looking for you. You then go back inside and act as if you just entered the yard.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-3"
+        }],
+        "time": ["Tuesday", "December", "22nd", "4:55", "AM"]
+    },
+    "welcome-to-schneeflocke-3": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Liz then invites you into the shed. You question it for a second, but then you remember that you've already checked the shed. Your cameras didn't detect any activity after you checked it, so you assume it's safe.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-4"
+        }],
+        "time": ["Tuesday", "December", "22nd", "4:57", "AM"]
+    },
+    "welcome-to-schneeflocke-4": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Liz enters in first; then, you enter. When you go in, you see a bright light. You keep on walking and then reach a snowy forest with a pair of footsteps. You follow the footsteps and reach the nearest settlement.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-5"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:12", "AM"]
+    },
+    "welcome-to-schneeflocke-5": {
+        "title": "Welcome to Schneeflocke",
+        "text": "'Welcome to Forest Settlement #37, John Schneeflocke,' said the guard. You have so many questions, so you catch up to Liz, on the other side of the gate.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-6"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:13", "AM"]
+    },
+    "welcome-to-schneeflocke-6": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Before you ask any questions, Liz answers them all: 'A magic portal. It only activates when permission comes from here, otherwise it's invisible. Every person in this settlement knows who you are... except for you. You haven't heard the full story about your identity. We're here to start planning for the battle.' You quietly follow Liz into the council room.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-1"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:15", "AM"]
+    },
+    "first-meeting-with-council-1": {
+        "title": "A Council Meeting",
+        "text": "Inside the room is a council. Liz goes in and says, 'My mission was successful. Next to me is John.' The chairman of the council says, 'What is John's plan for counteracting Steve the Terrible?' Liz replies, 'Ask him.'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-2"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:17", "AM"]
+    },
+    "first-meeting-with-council-2": {
+        "title": "A Council Meeting",
+        "text": "You reply, 'Let's be clear. I need to know exactly what's happening here before I do anything. Who are you all and what does Steve gain from attacking this dynasty?'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-3"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:18", "AM"]
+    },
+    "first-meeting-with-council-3": {
+        "title": "A Council Meeting",
+        "text": "The chairman says, 'Queen Winter XIV, alias Liz, why didn't you explain to John the gravity of this situation?' Liz responds, 'Sir Duckington and the rest of the council of advisors, I didn't have enough time to fully explain the situation, but I got most of the way there.'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-4"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:20", "AM"]
+    },
+    "first-meeting-with-council-4": {
+        "title": "A Council Meeting",
+        "text": "Liz then explains to you, 'First of all, those are my advisors. For your second question, Steve wants the riches, the resources, but most of all, the magic, like the portal you entered, of Schneeflocke.' You nod and then state, 'I'll need time to come up with a plan.'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "early-plan-formation-1"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:21", "AM"]
+    },
+    "early-plan-formation-1": {
+        "title": "The Battle Plan",
+        "text": "You've thought for hours about a possible plan, but you have no ideas. You need to do something, but what do you do?",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue Stressing Yourself Out",
+            "nextState": ""
+        }, {
+            "label": "Take a Nice Nap",
+            "nextState": ""
+        }, {
+            "label": "Take a Nice Break",
+            "nextState": ""
+        }],
+        "time": ["Tuesday", "December", "22nd", "10:13", "AM"]
     }
-} 
+}

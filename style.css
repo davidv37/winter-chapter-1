@@ -48,14 +48,29 @@ body.hotel-theme {
   color: #E9DFCC;
 }
 
-body.reunion-main-theme {
+body.reunion-day-theme {
   background-color: #F5E5D7;
   color: #C66B4B;
+}
+
+body.reunion-night-theme {
+  background-color: #1B1413;
+  color: #E28B6B;
 }
 
 body.snowball-fight-theme {
   background-color: #E3E9E8;
   color: #000563;
+}
+
+body.schneeflocke-dynasty-theme {
+  background-color: #1E3A5F;
+  color: #A5D8FF;
+}
+
+body.snowy-forest-theme {
+  background-color: #0F2036;
+  color: #E6F2FF;
 }
 
 a {
