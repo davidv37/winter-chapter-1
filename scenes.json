@@ -683,7 +683,7 @@
     },
     "snowball-fight-planning-2a": {
         "title": "The Snowball Fight",
-        "text": "You volunteer to be a captain, due to your awesome performance in previous years, with Liz, a girl about your age that you don't know, as the other captain.",
+        "text": "You volunteer to be a captain, due to your awesome performance in previous years, with Liz, a girl two years older than you that you don't know, as the other captain.",
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Continue",
@@ -693,7 +693,7 @@
     },
     "snowball-fight-planning-2b": {
         "title": "The Snowball Fight",
-        "text": "The group pressures you into not only joining, but becoming a captain due to your previous performance. After you get into the spirit, you learn you are going against Liz, a girl about your age you don't know.",
+        "text": "The group pressures you into not only joining, but becoming a captain due to your previous performance. After you get into the spirit, you learn you are going against Liz, a girl two years older than you you don't know.",
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Continue",
@@ -875,7 +875,7 @@
         "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "conversation-1"
         }],
         "time": ["Monday", "December", "21st", "1:16", "PM"]
     },
@@ -921,7 +921,7 @@
         "theme": "reunion-day-theme",
         "choices": [{
             "label": "Believe Her",
-            "nextState": "conversation-2"
+            "nextState": "conversation-3"
         }, {
             "label": "Don't Believe Her",
             "nextState": "the-unadventurous-1"
@@ -1004,7 +1004,7 @@
     "welcome-to-schneeflocke-4": {
         "title": "Welcome to Schneeflocke",
         "text": "Liz enters in first; then, you enter. When you go in, you see a bright light. You keep on walking and then reach a snowy forest with a pair of footsteps. You follow the footsteps and reach the nearest settlement.",
-        "theme": "schneeflocke-dynasty-theme",
+        "theme": "schneeflocke-dynasty-theme ",
         "choices": [{
             "label": "Continue",
             "nextState": "welcome-to-schneeflocke-5"
@@ -1014,7 +1014,7 @@
     "welcome-to-schneeflocke-5": {
         "title": "Welcome to Schneeflocke",
         "text": "'Welcome to Forest Settlement #37, John Schneeflocke,' said the guard. You have so many questions, so you catch up to Liz, on the other side of the gate.",
-        "theme": "schneeflocke-dynasty-theme",
+        "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "welcome-to-schneeflocke-6"
@@ -1024,7 +1024,7 @@
     "welcome-to-schneeflocke-6": {
         "title": "Welcome to Schneeflocke",
         "text": "Before you ask any questions, Liz answers them all: 'A magic portal. It only activates when permission comes from here, otherwise it's invisible. Every person in this settlement knows who you are... except for you. You haven't heard the full story about your identity. We're here to start planning for the battle.' You quietly follow Liz into the council room.",
-        "theme": "schneeflocke-dynasty-theme",
+        "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "first-meeting-with-council-1"
@@ -1067,24 +1067,199 @@
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "early-plan-formation-1"
+            "nextState": "plan-formation-1"
         }],
         "time": ["Tuesday", "December", "22nd", "5:21", "AM"]
     },
-    "early-plan-formation-1": {
+    "plan-formation-1": {
         "title": "The Battle Plan",
         "text": "You've thought for hours about a possible plan, but you have no ideas. You need to do something, but what do you do?",
-        "theme": "schneeflocke-dynasty-theme",
+        "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue Stressing Yourself Out",
-            "nextState": ""
+            "nextState": "plan-formation-stress-1"
         }, {
             "label": "Take a Nice Nap",
-            "nextState": ""
+            "nextState": "plan-formation-nap-1"
         }, {
             "label": "Take a Nice Break",
             "nextState": ""
         }],
         "time": ["Tuesday", "December", "22nd", "10:13", "AM"]
+    },
+    "plan-formation-stress-1": {
+        "title": "The Battle Plan",
+        "text": "You continue to work on a plan with ZERO breaks. You still have no ideas, and Steve strikes tomorrow morning. Before you can do anything else, you fall asleep.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-stress-2"
+        }],
+        "time": ["Wednesday", "December", "23rd", "10:13", "PM"]
+    },
+    "plan-formation-stress-2": {
+        "title": "The Imminent Defeat",
+        "text": "When you wake up, Steve and his army have surrounded you. You learn Schneeflocke has already lost, so what do you do?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Stay Loyal to Schneeflocke",
+            "nextState": "you-lost-ending-1"
+        }, {
+            "label": "Promise to Stay Out of This Forever",
+            "nextState": "you-lost-ending-2a"
+        }, {
+            "label": "Join Steve's Army",
+            "nextState": "you-lost-ending-3a"
+        }],
+        "time": ["Friday", "December", "25th", "2:34", "AM"]
+    },
+    "you-lost-ending-1": {
+        "title": "Ending: The Loyal Prisoner",
+        "text": "Steve orders to take you as a prisoner for life. You know you'll spend the rest of days just waiting...",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "menu"
+        }],
+        "time": ["Friday", "December", "25th", "2:47", "AM"]
+    },
+    "you-lost-ending-2a": {
+        "title": "Ending: Back to Normal",
+        "text": "Steve lets you go and makes sure you will never, ever think of Schneeflocke again.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-lost-ending-2b"
+        }],
+        "time": ["Friday", "December", "25th", "3:47", "AM"]
+    },
+    "you-lost-ending-2b": {
+        "title": "Ending: Back to Normal",
+        "text": "Life goes on like normal, except you notice it never snows again.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Saturday", "December", "26th", "12:13", "PM"]
+    },
+    "you-lost-ending-3a": {
+        "title": "Ending: The Traitor",
+        "text": "Steve says, 'How can I trust you?' You know two people that you can rat out.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Queen Winter, alias Liz",
+            "nextState": "you-lost-ending-3b"
+        }, {
+            "label": "Sir Duckington, Chairman of the Council of Advisors",
+            "nextState": "you-lost-ending-3c"
+        }],
+        "time": ["Friday", "December", "25th", "2:37", "AM"]
+    },
+    "you-lost-ending-3b": {
+        "title": "Ending: The Traitor",
+        "text": "You reveal Sir Duckington's hiding spot. Steve still doesn't trust you, so you must rat out Liz.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-lost-ending-3c"
+        }],
+        "time": ["Friday", "December", "25th", "2:39", "AM"]
+    },
+    "you-lost-ending-3c": {
+        "title": "Ending: The Traitor",
+        "text": "You reveal Liz's hiding spot. Steve trusts you, so you join his army as a Major.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "menu"
+        }],
+        "time": ["Friday", "December", "25th", "2:41", "AM"]
+    },
+    "plan-formation-nap-1": {
+        "title": "The Battle Plan",
+        "text": "You can't go to sleep yourself. You notice a sleep potion on a shelf, said to 'help with sleeping'. Do you drink it?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "plan-formation-stress-2"
+        }, {
+            "label": "No",
+            "nextState": "plan-formation-2"
+        }],
+        "time": ["Wednesday", "December", "23rd", "10:43", "AM"]
+    },
+    "plan-formation-2": {
+        "title": "The Battle Plan",
+        "text": "You have a good meal, and then you go for a walk. You see Liz also walking in the distance. Do you chat with her about your true identity?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "plan-formation-story-1"
+        }, {
+            "label": "No",
+            "nextState": ""
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:03", "AM"]
+    },
+    "plan-formation-story-1": {
+        "title": "Your True Identity",
+        "text": "You go up to Liz and ask, 'You told me I don't fully know who I am. Could I know?' Liz says, 'Let me tell you the story.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-story-2"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:05", "AM"]
+    },
+    "plan-formation-story-2": {
+        "title": "Your True Identity",
+        "text": "'I was born to King Robert VII & Queen Winter XIII. However, danger led them to flee the throne into a place nobody knows of, accidentally leaving me and my younger brother. To safeguard my brother, they put him with my uncle & aunt, while I stayed the monarch.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-story-3"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:06", "AM"]
+    },
+    "plan-formation-story-3": {
+        "title": "Your True Identity",
+        "text": "'Then, Steve the Terrible announced he would attack on the afternoon of Christmas Eve. I, in desperate need of an ally, had to go to my grandparents to convince to bring my younger brother.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-story-4"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:09", "AM"]
+    },
+    "plan-formation-story-4": {
+        "title": "Your True Identity",
+        "text": "You say, 'You're my sister?' Liz replied, 'Yes, I am.' After a moment of silence, your sister asks, 'What's the plan?' You reply, 'I'll need to study up on neowinter tactics, so I'll be heading to the library after this.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:10", "AM"]
+    },
+    "plan-formation-3": {
+        "title": "The Battle Plan",
+        "text": "You research for hours, taking healthy breaks, until you have an idea. You work on it, and then you are ready for the battle. You inform the army to get ready, and then you sleep as you get on the way towards Schneeflocke's .",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Wednesday", "December", "23rd", "7:12", "PM"]
+    },
+    "final-battle-preparation-1": {
+        "title": "Final Preparation",
+        "text": "",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": ""
+        }],
+        "time": ["Thursday", "December", "24th", "8:21", "AM"]
     }
 }
