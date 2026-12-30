@@ -233,7 +233,7 @@
     },
     "annoying-brother-problem": {
         "title": "On the Road",
-        "text": "Your little brother is annoying you (a lot). Earlier your parents noted that if anyone acts up, the whole family will skip on going the country's best hot chocolate shop. What do you do?",
+        "text": "Your little brother is annoying you (a lot). Earlier your parents noted that if anyone acts up, the whole family will skip going to the country's best hot chocolate shop. What do you do?",
         "theme": "road-theme",
         "choices": [{
             "label": "Ask Him to Politely Stop",
@@ -584,7 +584,7 @@
     },
     "own-response-to-paper": {
         "title": "The Mysterious Paper",
-        "text": "You figure out there are two people, Winter & Steve. There's also a dynasty that meanas Snowflake in German. You decide you need to talk to another person.",
+        "text": "You figure out there are two people, Winter & Steve. There's also a dynasty that means Snowflake in German. You decide you need to talk to another person.",
         "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
@@ -660,7 +660,7 @@
     },
     "grandparents-response-to-paper-5": {
         "title": "The Mysterious Paper",
-        "text": "You thank your grandparents for the story. You have a good idea of what the paper might be about, but you conclude that oyu'll wait for another sign to decide the paper's legitimacy.",
+        "text": "You thank your grandparents for the story. You have a good idea of what the paper might be about, but you conclude that you'll wait for another sign to decide the paper's legitimacy.",
         "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
@@ -798,7 +798,7 @@
     },
     "you-gave-up-3": {
         "title": "Ending: Lack of Perseverance",
-        "text": "On Christmas Eve, in an envelope, holds the truth of what would've happened if you just kept going. But the opportunity was wasted... ",
+        "text": "On Christmas Eve, in an envelope, holds the truth of what would've happened if you just kept going. But the opportunity was wasted...",
         "theme": "reunion-day-theme",
         "choices": [{ 
             "label": "Continue",
@@ -1004,7 +1004,7 @@
     "welcome-to-schneeflocke-4": {
         "title": "Welcome to Schneeflocke",
         "text": "Liz enters in first; then, you enter. When you go in, you see a bright light. You keep on walking and then reach a snowy forest with a pair of footsteps. You follow the footsteps and reach the nearest settlement.",
-        "theme": "schneeflocke-dynasty-theme ",
+        "theme": "schneeflocke-dynasty-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "welcome-to-schneeflocke-5"
@@ -1115,7 +1115,7 @@
     },
     "you-lost-ending-1": {
         "title": "Ending: The Loyal Prisoner",
-        "text": "Steve orders to take you as a prisoner for life. You know you'll spend the rest of days just waiting...",
+        "text": "Steve orders to take you as a prisoner for life. You know you'll spend the rest of your days just waiting...",
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
@@ -1204,7 +1204,7 @@
     },
     "plan-formation-story-1": {
         "title": "Your True Identity",
-        "text": "You go up to Liz and ask, 'You told me I don't fully know who I am. Could I know?' Liz says, 'Let me tell you the story.",
+        "text": "You go up to Liz and ask, 'You told me I don't fully know who I am. Could I know?' Liz says, 'Let me tell you the story.'",
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
@@ -1224,7 +1224,7 @@
     },
     "plan-formation-story-3": {
         "title": "Your True Identity",
-        "text": "'Then, Steve the Terrible announced he would attack on the afternoon of Christmas Eve. I, in desperate need of an ally, had to go to my grandparents to convince to bring my younger brother.'",
+        "text": "'Then, Steve the Terrible announced he would attack on the afternoon of Christmas Eve. I, in desperate need of an ally, had to go to my grandparents to convince them to bring my younger brother. I then had to convince my brother, which I also did successfully.'",
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
@@ -1244,7 +1244,7 @@
     },
     "plan-formation-3": {
         "title": "The Battle Plan",
-        "text": "You research for hours in the library about neowinter tactics, taking healthy breaks, until you have an idea. You work on it, and then you are ready for the battle. You inform the army to get ready, and then you sleep as you get on the way towards Schneeflocke's .",
+        "text": "You research for hours in the library about neowinter tactics, taking healthy breaks, until you have an idea. You work on it, and then you are ready for the battle. You inform the army to get ready, and then you sleep as you get on the way towards Schneeflocke's capital.",
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
@@ -1300,7 +1300,7 @@
     },
     "battle-lost-1": {
         "title": "The Battle of the Eve",
-        "text": "Without your army adapting, Steve infiltrated easily into. Queen Winter & Sir Duckington fled without you, so you go on the run to find them. After you do, the three of y'all decide to split up and hide in spots each of y'all knows. Steve has now found you, and gives you three options.",
+        "text": "Without your army adapting, Steve infiltrated easily into Schneeflocke's core. Queen Winter & Sir Duckington fled without you, so you go on the run to find them. After you do, the three of y'all decide to split up and hide in spots each of y'all knows. Steve has now found you, and gives you three options.",
         "theme": "snowball-battle-theme",
         "choices": [{
             "label": "Be His Prisoner",
@@ -1333,7 +1333,7 @@
         "theme": "snowball-battle-theme",
         "choices": [{
             "label": "Yes, I Will Take the Risk",
-            "nextState": ""
+            "nextState": "battle-3"
         }, {
             "label": "No, I'll Back Out",
             "nextState": "battle-lost-1"
@@ -1382,7 +1382,7 @@
     },
     "the-good-ending-2": {
         "title": "Ending: The Good One",
-        "text": "Liz invites you to stay as King John (the First, co-monarch), but you reject the offer and say that you want to finish your studies before taking your full duty as King John. ",
+        "text": "Liz invites you to stay as King John (the First, co-monarch), but you reject the offer and say that you want to finish your studies before taking your full duty as King John.",
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
             "label": "Continue",
@@ -1412,7 +1412,7 @@
     },
     "the-good-ending-5": {
         "title": "Ending: The Good One",
-        "text": "After a long, fun Christmas day, you go to bed. Before sleeping, you have a wish to find your real parents.",
+        "text": "After a long, fun Christmas day (with Cousin Nick pranking everyone with reverse psychology, like the guy he is), you go to bed. Before sleeping, you have a wish to find your real parents.",
         "theme": "reunion-night-theme",
         "choices": [{
             "label": "Continue",
