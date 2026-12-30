@@ -74,8 +74,8 @@
     },
     "transition-to-trip": {
         "title": "The Start of Winter Break",
-        "text": "After having hto chocolate and watching a movice, you go to sleep, ready for the break ahead of you.",
-        "theme": "road-theme",
+        "text": "After having hot chocolate and watching a movice, you go to sleep, ready for the break ahead of you.",
+        "theme": "home-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "first-day-at-home"
@@ -233,7 +233,7 @@
     },
     "road-trip-transition-1": {
         "title": "On the Road",
-        "text": "As you quietly wait, you look outside at the beatiful winter scenery. You appreciate the splendid view.",
+        "text": "As you quietly wait, you look outside at the beautiful winter scenery. You appreciate the splendid view.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
@@ -380,8 +380,8 @@
     },
     "road-trip-transition-2": {
         "title": "On the Road",
-        "text": "The sun start to fade in the sky, along with the moon rising. The family starts getting tired, and decides to take a vote in a few hours whether to stop or keep going.",
-        "theme": "hot-chocolate-theme",
+        "text": "The sun starts to fade in the sky, along with the moon rising. The family starts getting tired, and decides to take a vote in a few hours whether to stop or keep going.",
+        "theme": "road-theme",
         "choices": [{
             "label": "Continue",
             "nextState": "road-trip-stretch-vote"
@@ -433,7 +433,7 @@
     },
     "road-trip-transition-3a": {
         "title": "On the Road",
-        "text": "The whole family is glad they got a good night's sleep, and y'all talk about what could've happeend if you voted differently.",
+        "text": "The whole family is glad they got a good night's sleep, and y'all talk about what could've happened if you voted differently.",
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
@@ -479,7 +479,7 @@
             "label": "Continue",
             "nextState": "route-change-arises"
         }],
-        "time": ["Sunday", "December", "20th", "12:31", "AM"]
+        "time": ["Sunday", "December", "20th", "12:31", "PM"]
     },
     "route-change-arises": {
         "title": "On the Road",
@@ -546,9 +546,19 @@
         "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "first-night-at-reunion"
+            "nextState": "start-of-reunion"
         }],
         "time": ["Sunday", "December", "20th", "5:28", "PM"]
+    },
+    "start-of-reunion": {
+        "title": "At the Reunion",
+        "text": "Your family catches up with the rest of the family, grandparents, uncles, aunts. You catch up with your cousins and you overhear the name Liz. You don't know anyone by that name, but you leave that thought.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-night-at-reunion"
+        }],
+        "time": ["Sunday", "December", "20th", "7:02", "PM"]
     },
     "first-night-at-reunion": {
         "title": "At the Reunion",
@@ -714,13 +724,33 @@
         "theme": "reunion-day-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "snowball-fight-planning-1"
+            "nextState": "breakfast-together-1"
         }],
         "time": ["Monday", "December", "21st", "8:50", "AM"]
     },
+    "breakfast-together-1": {
+        "title": "Breakfast Together",
+        "text": "Minutes later, everyone comes down to have breakfast, the first meal of the new day. Your grandma & mom serve pancakes (a lot of 'em).",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "breakfast-together-2"
+        }],
+        "time": ["Monday", "December", "21st", "9:01", "AM"]
+    },
+    "breakfast-together-2": {
+        "title": "Breakfast Together",
+        "text": "After everyone ate pancakes to their fullest, the group pitches in with tidying up and starts talking about plans for the day. Specifically, the time for the annual snowball fight is being discussed.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-planning-1"
+        }],
+        "time": ["Monday", "December", "21st", "10:07", "AM"]
+    },
     "snowball-fight-planning-1": {
         "title": "The Snowball Fight",
-        "text": "After breakfast, the group decides to start a snowball fight with a game of Capture the Flag. Do you join?",
+        "text": "After a bit, part of the group decides to play in the snow with a game of Capture the Flag. Do you join?",
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Yes",
@@ -882,9 +912,19 @@
         "theme": "snowball-fight-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "overhearing-1"
+            "nextState": "hot-chocolate-and-cookies"
         }],
         "time": ["Monday", "December", "21st", "12:10", "PM"]
+    },
+    "hot-chocolate-and-cookies": {
+        "title": "The Snowball Fight",
+        "text": "After the celebration, both teams go inside for hot chocolate and cookies. Your team goes first, as it was rightfully earned. After that is lunch!",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-1"
+        }],
+        "time": ["Monday", "December", "21st", "12:42", "PM"]
     },
     "overhearing-1": {
         "title": "Eavesdropping",
@@ -1117,13 +1157,23 @@
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "plan-formation-1"
+            "nextState": "frustration-transition"
         }],
         "time": ["Tuesday", "December", "22nd", "5:21", "AM"]
     },
+    "frustration-transition": {
+        "title": "A Council Meeting",
+        "text": "You go to your cabin, which is absolutely wonderful. You sit down, hoping you have a plan in mind. But you don't, and you know it'll be a struggle to find a plan.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-1"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:28", "AM"]
+    },
     "plan-formation-1": {
         "title": "The Battle Plan",
-        "text": "You've thought for hours about a possible plan, but you have no ideas. You need to do something, but what do you do?",
+        "text": "You've thought for hours about a possible plan, but you have no ideas due to too much obscurity. You need to do something, but what do you do?",
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue Stressing Yourself Out",
@@ -1298,13 +1348,23 @@
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "final-battle-preparation-1"
+            "nextState": "plan-formation-4"
         }],
         "time": ["Wednesday", "December", "23rd", "7:12", "PM"]
     },
+    "plan-formation-4": {
+        "title": "The Battle Plan",
+        "text": "You wake up early as Liz wants to talk to you about the history of Schneeflocke's capital, which doesn't have a name (long story, maybe later). When the driver says, 'We're here', both of you hop off, ready for final preparations.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "final-battle-preparation-1"
+        }],
+        "time": ["Thursday", "December", "24th", "6:12", "AM"]
+    },
     "final-battle-preparation-1": {
-        "title": "Final Preparation",
-        "text": "You wake up on Christmas Eve. Last year, you would've drank some hot chocolate sitting by the Christmas tree, talking with family. This year, you go over battle plans, making sure Steve would not win.",
+        "title": "Final Preparations",
+        "text": " Last year, you would've drank some hot chocolate sitting by the Christmas tree, talking with family. This year, you go over battle plans, making sure Steve would not win.",
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
             "label": "Continue",
@@ -1313,7 +1373,7 @@
         "time": ["Thursday", "December", "24th", "8:21", "AM"]
     },
     "final-battle-preparation-2": {
-        "title": "Final Preparation",
+        "title": "Final Preparations",
         "text": "You and Liz make sure that everyone understands the plan, using neowinter tactics Steve the Terrible has no idea about to protect Schneeflocke.",
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
@@ -1323,7 +1383,7 @@
         "time": ["Thursday", "December", "24th", "9:19", "AM"]
     },
     "final-battle-preparation-3": {
-        "title": "Final Preparation",
+        "title": "Final Preparations",
         "text": "'There comes Steve,' says the commander of the army. And you know that entering war will be torture for your opposition.",
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
@@ -1472,7 +1532,27 @@
     },
     "the-good-ending-6": {
         "title": "Ending: The Good One",
-        "text": "You go through your first day of school after winter break. As you remember standing there, right at the start of winter break, you think about how winter break changed your life... and what could possibly come...",
+        "text": "As you say goodbye a few days before break ends, you review the events of break (specifically before Christmas, as that was more interesting).",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-7"
+        }],
+        "time": ["Saturday", "January", "2nd", "6:13", "AM"]
+    },
+    "the-good-ending-7": {
+        "title": "Ending: The Good One",
+        "text": "Before school starts for the new year, you sit there, just thinking. You're probably not going to experience another break like this year, but who knows?",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-8"
+        }],
+        "time": ["Monday", "January", "4th", "8:03", "AM"]
+    },
+    "the-good-ending-8": {
+        "title": "Ending: The Good One",
+        "text": "You go through your first day of school after winter break. As you remember standing there, right at the start of winter break, you think about how winter break changed your life once again... and how next year could possibly match this...",
         "theme": "school-theme",
         "choices": [{
             "label": "The End",
