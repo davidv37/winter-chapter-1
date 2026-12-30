@@ -73,6 +73,11 @@ body.snowy-forest-theme {
   color: #E6F2FF;
 }
 
+body.snowball-battle-theme {
+  background-color: #ECE7E7;
+  color: #C62828;
+}
+
 a {
   text-decoration: none;
 }

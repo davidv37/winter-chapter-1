@@ -844,7 +844,7 @@
             "label": "Yes",
             "nextState": "overhearing-2"
         }, {
-            "label": "Yes",
+            "label": "No",
             "nextState": "conversation-1"
         }],
         "time": ["Monday", "December", "21st", "1:12", "PM"]
@@ -1083,7 +1083,7 @@
             "nextState": "plan-formation-nap-1"
         }, {
             "label": "Take a Nice Break",
-            "nextState": ""
+            "nextState": "plan-formation-2"
         }],
         "time": ["Tuesday", "December", "22nd", "10:13", "AM"]
     },
@@ -1198,7 +1198,7 @@
             "nextState": "plan-formation-story-1"
         }, {
             "label": "No",
-            "nextState": ""
+            "nextState": "plan-formation-3"
         }],
         "time": ["Wednesday", "December", "23rd", "11:03", "AM"]
     },
@@ -1238,28 +1238,196 @@
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "plan-formation-3"
         }],
         "time": ["Wednesday", "December", "23rd", "11:10", "AM"]
     },
     "plan-formation-3": {
         "title": "The Battle Plan",
-        "text": "You research for hours, taking healthy breaks, until you have an idea. You work on it, and then you are ready for the battle. You inform the army to get ready, and then you sleep as you get on the way towards Schneeflocke's .",
+        "text": "You research for hours in the library about neowinter tactics, taking healthy breaks, until you have an idea. You work on it, and then you are ready for the battle. You inform the army to get ready, and then you sleep as you get on the way towards Schneeflocke's .",
         "theme": "snowy-forest-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "final-battle-preparation-1"
         }],
         "time": ["Wednesday", "December", "23rd", "7:12", "PM"]
     },
     "final-battle-preparation-1": {
         "title": "Final Preparation",
-        "text": "",
+        "text": "You wake up on Christmas Eve. Last year, you would've drank some hot chocolate sitting by the Christmas tree, talking with family. This year, you go over battle plans, making sure Steve would not win.",
         "theme": "schneeflocke-dynasty-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": ""
+            "nextState": "final-battle-preparation-2"
         }],
         "time": ["Thursday", "December", "24th", "8:21", "AM"]
+    },
+    "final-battle-preparation-2": {
+        "title": "Final Preparation",
+        "text": "You and Liz make sure that everyone understands the plan, using neowinter tactics Steve the Terrible has no idea about to protect Schneeflocke.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "final-battle-preparation-3"
+        }],
+        "time": ["Thursday", "December", "24th", "9:19", "AM"]
+    },
+    "final-battle-preparation-3": {
+        "title": "Final Preparation",
+        "text": "'There comes Steve,' says the commander of the army. And you know that entering war will be torture for your opposition.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "battle-1"
+        }],
+        "time": ["Thursday", "December", "24th", "10:59", "AM"]
+    },
+    "battle-1": {
+        "title": "The Battle of the Eve",
+        "text": "After hours of you all dominating, Steve and his army finally adapts to the tactics. Even though their army is now just a third of yours, all your attacks are useless. What do you do?",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Use Plan B => Very VERY High Danger",
+            "nextState": "battle-2b"
+        }, {
+            "label": "Adapt to their Adaptations",
+            "nextState": "battle-2a"
+        }, {
+            "label": "Do Nothing",
+            "nextState": "battle-lost-1"
+        }],
+        "time": ["Thursday", "December", "24th", "3:12", "PM"]
+    },
+    "battle-lost-1": {
+        "title": "The Battle of the Eve",
+        "text": "Without your army adapting, Steve infiltrated easily into. Queen Winter & Sir Duckington fled without you, so you go on the run to find them. After you do, the three of y'all decide to split up and hide in spots each of y'all knows. Steve has now found you, and gives you three options.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Be His Prisoner",
+            "nextState": "you-lost-ending-1"
+        }, {
+           "label": "Leave Schneeflocke Forever",
+            "nextState": "you-lost-ending-2a" 
+        }, {
+           "label": "Betray Schneeflocke & Join His Army",
+            "nextState": "you-lost-ending-3a" 
+        }],
+        "time": ["Friday", "December", "25th", "2:33", "AM"]
+    },
+    "battle-2a": {
+        "title": "The Battle of the Eve",
+        "text": "Adapting is not enough. Steve's army still stands, strong against your attacks. You only have two options.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Use Plan B => Very VERY High Danger",
+            "nextState": "battle-2b"
+        }, {
+            "label": "Do Nothing",
+            "nextState": "battle-lost-1"
+        }],
+        "time": ["Thursday", "December", "24th", "3:43", "PM"]
+    },
+    "battle-2b": {
+        "title": "The Battle of the Eve",
+        "text": "You have chosen Plan B, right? Your advisors warn you for a bit, making sure you're aware this means your goal is to destroy the opposition, not protect Schneeflocke.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Yes, I Will Take the Risk",
+            "nextState": ""
+        }, {
+            "label": "No, I'll Back Out",
+            "nextState": "battle-lost-1"
+        }],
+        "time": ["Thursday", "December", "24th", "4:03", "PM"]
+    },
+    "battle-3": {
+        "title": "The Battle of the Eve",
+        "text": "Only 15 percent of your army stayed at Schneeflocke, while the other 85 percent went to Stevenmaa, Steve the Terrible's dynasty. Basically, Stevenmaa is now the army's main objective.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "battle-4"
+        }],
+        "time": ["Thursday", "December", "24th", "4:12", "PM"]
+    },
+    "battle-4": {
+        "title": "The Battle of the Eve",
+        "text": "As you wait, trying to stall Steve and his army, Stevenmaa falls due to their weak protection. Steve's bad allocation of resources led you to basically win.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "battle-5"
+        }],
+        "time": ["Thursday", "December", "24th", "5:03", "PM"]
+    },
+    "battle-5": {
+        "title": "The Battle of the Eve",
+        "text": "You announce to Steve, 'We win. Stevenmaa has fallen!' Schneeflocke celebrates as the last of Stevenmaa's army falls under Queen Winter's rule.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-1"
+        }],
+        "time": ["Thursday", "December", "24th", "5:05", "PM"]
+    },
+    "the-good-ending-1": {
+        "title": "Ending: The Good One",
+        "text": "To celebrate, Liz holds a grand party, invites the rest of the family (who now know about Schneeflocke). As you look at your 'parents', who are actually your uncle & aunt, you wonder where your real parents are.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-2"
+        }],
+        "time": ["Thursday", "December", "24th", "7:04", "PM"]
+    },
+    "the-good-ending-2": {
+        "title": "Ending: The Good One",
+        "text": "Liz invites you to stay as King John (the First, co-monarch), but you reject the offer and say that you want to finish your studies before taking your full duty as King John. ",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-3"
+        }],
+        "time": ["Thursday", "December", "24th", "7:46", "PM"]
+    },
+    "the-good-ending-3": {
+        "title": "Ending: The Good One",
+        "text": "You all return home, along with Liz (just for a day, though) and go to bed, excited for Christmas.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-4"
+        }],
+        "time": ["Thursday", "December", "24th", "9:12", "PM"]
+    },
+    "the-good-ending-4": {
+        "title": "Ending: The Good One",
+        "text": "When you wake up, it's time to open your present! You get exactly what you wished for.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-5"
+        }],
+        "time": ["Friday", "December", "25th", "7:16", "AM"]
+    },
+    "the-good-ending-5": {
+        "title": "Ending: The Good One",
+        "text": "After a long, fun Christmas day, you go to bed. Before sleeping, you have a wish to find your real parents.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-6"
+        }],
+        "time": ["Friday", "December", "25th", "9:43", "PM"]
+    },
+    "the-good-ending-6": {
+        "title": "Ending: The Good One",
+        "text": "You go through your first day of school after winter break. As you remember standing there, right at the start of winter break, you think about how winter break changed your life... and what could possibly come...",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "The End",
+            "nextState": "menu"
+        }],
+        "time": ["Monday", "January", "4th", "3:35", "PM"]
     }
 }
