@@ -1,0 +1,1563 @@
+{
+    "menu": {
+        "title": "Winter: Chapter 1",
+        "text": "Press 'Start' to begin Winter: Chapter 1, a winter-themed story game.",
+        "theme": "menu-theme",
+        "choices": [{
+            "label": "Start",
+            "nextState": "end-of-school"
+        }],
+        "time": ["Friday", "December", "18th", "3:00", "PM"]
+    },
+    "time-travel-possibility": {
+        "title": "After Everything Occurs",
+        "text": "A random person comes along and informs you about the opportunity to time travel and explore alternate paths. Do you go ahead and start your winter break over?",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "time-travel-yes"
+        }, {
+            "label": "No",
+            "nextState": "time-travel-no"
+        }],
+        "time": ["Wednesday", "March", "31st", "3:32", "PM"]
+    },
+    "time-travel-yes": {
+        "title": "The End",
+        "text": "You decide to time travel and choose an alternate path. Be wise!",
+        "theme": "menu-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "end-of-school"
+        }],
+        "time": ["Wednesday", "March", "31st", "3:33", "PM"]
+    },
+    "time-travel-no": {
+        "title": "The End",
+        "text": "Life stays the way it is, and that is the end to this story.",
+        "theme": "menu-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "menu"
+        }],
+        "time": ["Wednesday", "March", "31st", "3:33", "PM"]
+    },
+    "end-of-school": {
+        "title": "The End of the Semester",
+        "text": "The bell rings to end the semester. Your teacher says, 'Have a good break!' as you & your classmates leave the school.",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "foreshadowing-1"
+        }],
+        "time": ["Friday", "December", "18th", "3:29", "PM"]
+    },
+    "foreshadowing-1": {
+        "title": "The Start of Winter Break",
+        "text": "As you look back at the school, you wonder what will happen this winter break. School doesn't start until next year, and who knows what'll happen between now and then.",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "start-of-break"
+        }],
+        "time": ["Friday", "December", "18th", "3:37", "PM"]
+    },
+    "start-of-break": {
+        "title": "The Start of Winter Break",
+        "text": "Right after that thought, your parents come and pick you up. You're ready to start this winter break!",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "transition-to-trip"
+        }],
+        "time": ["Friday", "December", "18th", "3:39", "PM"]
+    },
+    "transition-to-trip": {
+        "title": "The Start of Winter Break",
+        "text": "After having hot chocolate and watching a movice, you go to sleep, ready for the break ahead of you.",
+        "theme": "home-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-day-at-home"
+        }],
+        "time": ["Friday", "December", "18th", "7:52", "PM"]
+    },
+    "first-day-at-home": {
+        "title": "Getting Ready for the Road",
+        "text": "Rise and shine at home! You're up really early as you have to travel for two days to get to the family Christmas reunion.",
+        "theme": "home-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "breakfast-vote"
+        }],
+        "time": ["Saturday", "December", "19th", "5:49", "AM"]
+    },
+    "breakfast-vote": {
+        "title": "On the Road",
+        "text": "Your family is ahead of schedule, so you all decide to take a vote for Chick-fil-A or McDonald's for breakfast. You own the deciding vote. What do you choose?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Chick-fil-A",
+            "nextState": "chick-fil-a-order"
+        }, {
+            "label": "McDonald's",
+            "nextState": "mc-donalds-order"
+        }],
+        "time": ["Saturday", "December", "19th", "8:13", "AM"]
+    },
+    "chick-fil-a-order": {
+        "title": "At Chick-fil-A",
+        "text": "As you chose Chick-fil-A, your family goes to the nearest one. They ask for your order right before they get there.",
+        "theme": "chick-fil-a-theme",
+        "choices": [{
+            "label": "Chick-n-Minis + Hash Browns",
+            "nextState": "order-option-1"
+        }, {
+            "label": "Hash Browns x2",
+            "nextState": "order-option-2"
+        }, {
+            "label": "Biscuit",
+            "nextState": "order-option-3"
+        }, {
+            "label": "Coffee",
+            "nextState": "order-option-4"
+        }],
+        "time": ["Saturday", "December", "19th", "8:25", "AM"]
+    },
+    "mc-donalds-order": {
+        "title": "At McDonald's",
+        "text": "As you chose McDonald's, your family goes to the nearest one. They ask for your order right before they get there.",
+        "theme": "mc-donalds-theme",
+        "choices": [{
+            "label": "Coffee",
+            "nextState": "order-option-4"
+        }, {
+            "label": "Biscuit",
+            "nextState": "order-option-3"
+        }, {
+            "label": "Hash Browns",
+            "nextState": "order-option-2"
+        }, {
+            "label": "Big Breakfast",
+            "nextState": "order-option-5"
+        }, {
+            "label": "Hotcakes",
+            "nextState": "order-option-6"
+        }, {
+            "label": "McMuffin",
+            "nextState": "order-option-7"
+        }],
+        "time": ["Saturday", "December", "19th", "8:23", "AM"]
+    },
+    "order-option-1": {
+        "title": "On the Road",
+        "text": "You enjoy eating your Chick-n-Minis & hash browns.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-1"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-2": {
+        "title": "On the Road",
+        "text": "You enjoy eating your hash browns.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-1"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-3": {
+        "title": "On the Road",
+        "text": "You enjoy eating your biscuit.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-1"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-4": {
+        "title": "On the Road",
+        "text": "You enjoy drinking your coffee.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-1"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-5": {
+        "title": "On the Road",
+        "text": "Your parents find out that Big Breakfast isn't available. You have to choose another option.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Coffee",
+            "nextState": "order-option-4"
+        }, {
+            "label": "Biscuit",
+            "nextState": "order-option-3"
+        }, {
+            "label": "Hash Browns",
+            "nextState": "order-option-2"
+        }, {
+            "label": "Hotcakes",
+            "nextState": "order-option-6"
+        }, {
+            "label": "McMuffin",
+            "nextState": "order-option-7"
+        }],
+        "time": ["Saturday", "December", "19th", "8:35", "AM"]
+    },
+    "order-option-6": {
+        "title": "On the Road",
+        "text": "You enjoy eating your Hotcakes.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-1"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "order-option-7": {
+        "title": "On the Road",
+        "text": "You enjoy eating your McMuffin.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-1"
+        }],
+        "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "road-trip-transition-1": {
+        "title": "On the Road",
+        "text": "As you quietly wait, you look outside at the beautiful winter scenery. You appreciate the splendid view.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "third-way-there"
+        }],
+        "time": ["Saturday", "December", "19th", "10:41", "AM"]
+    },
+    "third-way-there": {
+        "title": "On the Road",
+        "text": "After another stretch on the road, your dad announces to the family that the trip is officially a third of the way done.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "annoying-brother-problem"
+        }],
+        "time": ["Saturday", "December", "19th", "12:06", "PM"]
+    },
+    "annoying-brother-problem": {
+        "title": "On the Road",
+        "text": "Your little brother is annoying you (a lot). Earlier your parents noted that if anyone acts up, the whole family will skip going to the country's best hot chocolate shop. What do you do?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Ask Him to Politely Stop",
+            "nextState": "annoying-brother-response-1"
+        }, {
+            "label": "Ignore Him",
+            "nextState": "hot-chocolate-1"
+        }, {
+            "label": "Tell on Him",
+            "nextState": "annoying-brother-response-3"
+        }, {
+            "label": "Yell at Him",
+            "nextState": "annoying-brother-response-5"
+        }],
+        "time": ["Saturday", "December", "19th", "1:43", "PM"]
+    },
+    "annoying-brother-response-1": {
+        "title": "On the Road",
+        "text": "Your little brother says, 'I don't care.' and continues annoying you.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Politely Explain Your Thoughts",
+            "nextState": "annoying-brother-response-2"
+        }, {
+            "label": "Ignore Him",
+            "nextState": "hot-chocolate-1"
+        }, {
+            "label": "Tell on Him",
+            "nextState": "annoying-brother-response-3"
+        }, {
+            "label": "Yell at Him",
+            "nextState": "annoying-brother-response-5"
+        }],
+        "time": ["Saturday", "December", "19th", "1:43", "PM"]
+    },
+    "annoying-brother-response-2": {
+        "title": "On the Road",
+        "text": "After politely explaining your thoughts, your brother listens and the issue is resolved.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-1"
+        }],
+        "time": ["Saturday", "December", "19th", "1:45", "PM"]
+    },
+    "annoying-brother-response-3": {
+        "title": "On the Road",
+        "text": "You notify your parents about your little brother's behavior. Your parents then explain to your little brother that being annoying is rude. Your little brother understands and says, 'I'm sorry' to you.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Be Satisfied",
+            "nextState": "hot-chocolate-1"
+        }, {
+            "label": "Demand for More",
+            "nextState": "annoying-brother-response-4"
+        }],
+        "time": ["Saturday", "December", "19th", "1:44", "PM"]
+    },
+    "annoying-brother-response-4": {
+        "title": "On the Road",
+        "text": "Your parents decide due to your behavior in asking for a bigger punishment that there will be no hot chocolate.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-2"
+        }],
+        "time": ["Saturday", "December", "19th", "1:44", "PM"]
+    },
+    "annoying-brother-response-5": {
+        "title": "On the Road",
+        "text": "Your parents enquire about the cause of the argument you and your little brother started and decide that there will be no hot chocolate due to it.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-2"
+        }],
+        "time": ["Saturday", "December", "19th", "1:44", "PM"]
+    },
+    "hot-chocolate-1": {
+        "title": "On the Road",
+        "text": "Your family stops at the country's best hot chocolate shop and bought some. You really, really enjoy it.",
+        "theme": "hot-chocolate-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-2"
+        }],
+        "time": ["Saturday", "December", "19th", "3:06", "PM"]
+    },
+    "hot-chocolate-2": {
+        "title": "On the Road",
+        "text": "The ride since has been awkward. Your parents have kept the same decision, and you must decide what to do.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Complain",
+            "nextState": "hot-chocolate-3"
+        }, {
+            "label": "Take Responsibility",
+            "nextState": "hot-chocolate-4"
+        }, {
+            "label": "Do Nothing",
+            "nextState": "road-trip-transition-2"
+        }],
+        "time": ["Saturday", "December", "19th", "2:43", "PM"]
+    },
+    "hot-chocolate-3": {
+        "title": "On the Road",
+        "text": "Due to your complaining, your parents decide to further punish you by taking the rest of the family to the shop while you wait in the car. Everyone finishes and hops inside.",
+        "theme": "hot-chocolate-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-2"
+        }],
+        "time": ["Saturday", "December", "19th", "3:12", "PM"]
+    },
+    "hot-chocolate-4": {
+        "title": "On the Road",
+        "text": "Your parents appreciate that you were mature and took responsibility for your actions, so they decide to take everyone.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-1"
+        }],
+        "time": ["Saturday", "December", "19th", "2:45", "PM"]
+    },
+    "road-trip-transition-2": {
+        "title": "On the Road",
+        "text": "The sun starts to fade in the sky, along with the moon rising. The family starts getting tired, and decides to take a vote in a few hours whether to stop or keep going.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-stretch-vote"
+        }],
+        "time": ["Saturday", "December", "19th", "5:43", "PM"]
+    },
+    "road-trip-stretch-vote": {
+        "title": "On the Road",
+        "text": "A vote must be taken for whether to stop now, wake up early, and do 8 hours on Sunday or keep on going, sleep in late, and do 4 hours on Sunday.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Stop Now & Do 8 Hours on Sunday",
+            "nextState": "eight-hours-on-sunday-1"
+        }, {
+            "label": "Continue & Do 4 Hours on Sunday",
+            "nextState": "four-hours-on-sunday-1"
+        }],
+        "time": ["Saturday", "December", "19th", "7:54", "PM"]
+    },
+    "eight-hours-on-sunday-1": {
+        "title": "At the Hotel",
+        "text": "Your family takes the next hotel they find. You all decide to check out by 8:00 AM the next day in order to get there by 6:00 PM with ample time for stops.",
+        "theme": "hotel-theme", 
+        "choices": [{
+            "label": "Continue",
+            "nextState": "eight-hours-on-sunday-2"
+        }],
+        "time": ["Saturday", "December", "19th", "8:07", "PM"]
+    },
+    "eight-hours-on-sunday-2": {
+        "title": "At the Hotel",
+        "text": "Good night! You go to bed.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "eight-hours-on-sunday-3"
+        }],
+        "time": ["Saturday", "December", "19th", "8:16", "PM"]
+    },
+    "eight-hours-on-sunday-3": {
+        "title": "At the Hotel",
+        "text": "Rise and shine! This is your second full day of winter break, and your family still has to travel 8 hours!",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-3a"
+        }],
+        "time": ["Sunday", "December", "20th", "6:24", "AM"]
+    },
+    "road-trip-transition-3a": {
+        "title": "On the Road",
+        "text": "The whole family is glad they got a good night's sleep, and y'all talk about what could've happened if you voted differently.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-arises"
+        }],
+        "time": ["Sunday", "December", "20th", "9:24", "AM"]
+    },
+    "four-hours-on-sunday-1": {
+        "title": "On the Road",
+        "text": "Your mom looks for a good hotel four hours away, while the ones who voted to sleep early fuss.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "four-hours-on-sunday-2"
+        }],
+        "time": ["Saturday", "December", "19th", "7:56", "PM"]
+    },
+    "four-hours-on-sunday-2": {
+        "title": "At the Hotel",
+        "text": "Everyone's tired, as it is already Sunday. As soon as you enter the hotel room, you fall asleep. You all have to check out by 11:00 AM the next day.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "four-hours-on-sunday-3"
+        }],
+        "time": ["Sunday", "December", "20th", "12:03", "AM"]
+    },
+    "four-hours-on-sunday-3": {
+        "title": "At the Hotel",
+        "text": "Rise and shine! It's time to finish off strong with just 4 hours left.",
+        "theme": "hotel-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-transition-3b"
+        }],
+        "time": ["Sunday", "December", "20th", "11:23", "AM"]
+    },
+    "road-trip-transition-3b": {
+        "title": "On the Road",
+        "text": "Everybody's cranky, and you wish you chose differently last night.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-arises"
+        }],
+        "time": ["Sunday", "December", "20th", "12:31", "PM"]
+    },
+    "route-change-arises": {
+        "title": "On the Road",
+        "text": "Your GPS suddenly tells your family to get off the Interstate due to a traffic jam. You see no traffic, and as the analyzer of the family, it's up to you to choose what to do.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Listen to the GPS",
+            "nextState": "route-change-1"
+        }, {
+            "label": "Stay on the Interstate",
+            "nextState": "no-route-change-1"
+        }],
+        "time": ["Sunday", "December", "20th", "1:14", "PM"]
+    },
+    "route-change-1": {
+        "title": "On the Road",
+        "text": "Your parents listen to the GPS and waste time. Do you suggest to get back on the Interstate?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "no-route-change-2"
+        }, {
+            "label": "No",
+            "nextState": "route-change-2"
+        }],
+        "time": ["Sunday", "December", "20th", "1:23", "PM"]
+    },
+    "no-route-change-1": {
+        "title": "On the Road",
+        "text": "Your parents stick on the Interstate and didn't waste time. However, the GPS wants to get off the Interstate. Do you listen to the GPS now?",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "route-change-2"
+        }, {
+            "label": "No",
+            "nextState": "no-route-change-2"
+        }],
+        "time": ["Sunday", "December", "20th", "1:21", "PM"]
+    },
+    "route-change-2": {
+        "title": "On the Road",
+        "text": "You see a traffic jam happening on the Interstate, and are glad you chose correctly. Thanks to this, your family doesn't have to rush eating lunch.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-done"
+        }],
+        "time": ["Sunday", "December", "20th", "1:34", "PM"]
+    },
+    "no-route-change-2": {
+        "title": "On the Road",
+        "text": "Your family gets stuck in a traffic jam. Due to this, lunch must be rushed.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-done"
+        }],
+        "time": ["Sunday", "December", "20th", "1:34", "PM"]
+    },
+    "road-trip-done": {
+        "title": "At the Reunion",
+        "text": "Your family makes it! After almost two days on the road & many events, it's finally time to enjoy your winter break!",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "start-of-reunion"
+        }],
+        "time": ["Sunday", "December", "20th", "5:28", "PM"]
+    },
+    "start-of-reunion": {
+        "title": "At the Reunion",
+        "text": "Your family catches up with the rest of the family, grandparents, uncles, aunts. You catch up with your cousins and you overhear the name Liz. You don't know anyone by that name, but you leave that thought.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-night-at-reunion"
+        }],
+        "time": ["Sunday", "December", "20th", "7:02", "PM"]
+    },
+    "first-night-at-reunion": {
+        "title": "At the Reunion",
+        "text": "You go to bed, ready to enjoy this reunion!",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "foreshadowing-2"
+        }],
+        "time": ["Sunday", "December", "20th", "8:52", "PM"]
+    },
+    "foreshadowing-2": {
+        "title": "Middle of the Night",
+        "text": "You wake up in the middle of the night. When you open your eyes, you see the following message written on a paper: 'Danger is coming to Winter. I don't know how Steve the Terrible will attack, but only you can save Winter. Good luck, young one, as the hope of the Schneeflocke Dynasty depends on you.' You're confused, so you keep the paper somewhere safe and go back to bed.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "response-to-paper-1"
+        }],
+        "time": ["Monday", "December", "21st", "2:57", "AM"]
+    },
+    "response-to-paper-1": {
+        "title": "The Mysterious Paper",
+        "text": "When you wake up, you remember the paper. What do you do about it?",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Ignore It",
+            "nextState": "you-never-cared-to-learn-1"
+        }, {
+           "label": "Tell Someone",
+            "nextState": "response-to-paper-2" 
+        }, {
+            "label": "Figure It Out Yourself",
+            "nextState": "own-response-to-paper" 
+        }],
+        "time": ["Monday", "December", "21st", "8:21", "AM"]
+    },
+    "you-never-cared-to-learn-1": {
+        "title": "Ending: The Incurious Mind",
+        "text": "You never cared to learn about the Schneeflocke Dynasty, about Winter, about Steve the Terrible. The paper left your memory, and the rest of your break went on like normal.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-never-cared-to-learn-2"
+        }],
+        "time": ["Monday", "December", "21st", "8:23", "AM"]
+    },
+    "you-never-cared-to-learn-2": {
+        "title": "Ending: The Incurious Mind",
+        "text": "When you return back, life goes on like normal. You learn about none of the secrets the curious you would've learned.",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-never-cared-to-learn-3"
+        }],
+        "time": ["Monday", "January", "4th", "8:43", "AM"]
+    },
+    "you-never-cared-to-learn-3": {
+        "title": "Ending: The Incurious Mind",
+        "text": "Winter disappeared (not the season, but the person). Snow never fell again in the world, all because of the incurious mind.",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Monday", "January", "4th", "9:13", "AM"]
+    },
+    "response-to-paper-2": {
+        "title": "The Mysterious Paper",
+        "text": "You have decided to tell someone about it, but who do you trust?",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Your Parents",
+            "nextState": "parents-response-to-paper"
+        }, {
+           "label": "Your Siblings",
+            "nextState": "siblings-response-to-paper" 
+        }, {
+           "label": "Your Grandparents",
+            "nextState": "grandparents-response-to-paper-1" 
+        }],
+        "time": ["Monday", "December", "21st", "8:23", "AM"]
+    },
+    "own-response-to-paper": {
+        "title": "The Mysterious Paper",
+        "text": "You figure out there are two people, Winter & Steve. There's also a dynasty that means Snowflake in German. You decide you need to talk to another person.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "response-to-paper-2"
+        }],
+        "time": ["Monday", "December", "21st", "8:28", "AM"]
+    },
+    "parents-response-to-paper": {
+        "title": "The Mysterious Paper",
+        "text": "Your parents just shrug and tell it was probably a prank from a family member, likely Cousin Nick.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Go to Your Grandparents",
+            "nextState": "grandparents-response-to-paper-1"
+        }],
+        "time": ["Monday", "December", "21st", "8:35", "AM"]
+    },
+    "siblings-response-to-paper": {
+        "title": "The Mysterious Paper",
+        "text": "Your siblings laugh and say, 'You got tricked by Cousin Nick!'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Go to Your Parents",
+            "nextState": "parents-response-to-paper"
+        }, {
+            "label": "Go to Your Grandparents",
+            "nextState": "grandparents-response-to-paper-1"
+        }],
+        "time": ["Monday", "December", "21st", "8:32", "AM"]
+    },
+    "grandparents-response-to-paper-1": {
+        "title": "The Mysterious Paper",
+        "text": "Your grandparents say, 'It's a long story... do you want to hear it?'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "grandparents-response-to-paper-2"
+        }, {
+            "label": "No",
+            "nextState": "you-never-cared-to-learn-1"
+        }],
+        "time": ["Monday", "December", "21st", "8:41", "AM"]
+    },
+    "grandparents-response-to-paper-2": {
+        "title": "The Mysterious Paper",
+        "text": "'Long ago, there existed a dynasty, named the Schneeflocke Dynasty, in the middle of nowhere. A king named Steve I once ruled, and he wanted to own Schneeflocke's riches. Queen Winter I, ruling at the time, had to defend the land.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "grandparents-response-to-paper-3"
+        }],
+        "time": ["Monday", "December", "21st", "8:43", "AM"]
+    },
+    "grandparents-response-to-paper-3": {
+        "title": "The Mysterious Paper",
+        "text": "'Queen Winter used neo-winter battle tactics in order to scare Steve's army away. Since then, the Steves have sought revenge. It was once predicted that Steve XIII would be Steve the Terrible, and be a threat to the winter dynasty.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "grandparents-response-to-paper-4"
+        }],
+        "time": ["Monday", "December", "21st", "8:47", "AM"]
+    },
+    "grandparents-response-to-paper-4": {
+        "title": "The Mysterious Paper",
+        "text": "'But in the end it's all a story, and that probably won't ever be useful. Who knows if it's true or not?'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "grandparents-response-to-paper-5"
+        }],
+        "time": ["Monday", "December", "21st", "8:48", "AM"]
+    },
+    "grandparents-response-to-paper-5": {
+        "title": "The Mysterious Paper",
+        "text": "You thank your grandparents for the story. You have a good idea of what the paper might be about, but you conclude that you'll wait for another sign to decide the paper's legitimacy.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "breakfast-together-1"
+        }],
+        "time": ["Monday", "December", "21st", "8:50", "AM"]
+    },
+    "breakfast-together-1": {
+        "title": "Breakfast Together",
+        "text": "Minutes later, everyone comes down to have breakfast, the first meal of the new day. Your grandma & mom serve pancakes (a lot of 'em).",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "breakfast-together-2"
+        }],
+        "time": ["Monday", "December", "21st", "9:01", "AM"]
+    },
+    "breakfast-together-2": {
+        "title": "Breakfast Together",
+        "text": "After everyone ate pancakes to their fullest, the group pitches in with tidying up and starts talking about plans for the day. Specifically, the time for the annual snowball fight is being discussed.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-planning-1"
+        }],
+        "time": ["Monday", "December", "21st", "10:07", "AM"]
+    },
+    "snowball-fight-planning-1": {
+        "title": "The Snowball Fight",
+        "text": "After a bit, part of the group decides to play in the snow with a game of Capture the Flag. Do you join?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "snowball-fight-planning-2a"
+        }, {
+            "label": "No",
+            "nextState": "snowball-fight-planning-2b"
+        }],
+        "time": ["Monday", "December", "21st", "10:50", "AM"]
+    },
+    "snowball-fight-planning-2a": {
+        "title": "The Snowball Fight",
+        "text": "You volunteer to be a captain, due to your awesome performance in previous years, with Liz, a girl two years older than you that you don't know, as the other captain.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-team-formation-1"
+        }],
+        "time": ["Monday", "December", "21st", "10:52", "AM"]
+    },
+    "snowball-fight-planning-2b": {
+        "title": "The Snowball Fight",
+        "text": "The group pressures you into not only joining, but becoming a captain due to your previous performance. After you get into the spirit, you learn you are going against Liz, a girl two years older than you you don't know.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-team-formation-1"
+        }],
+        "time": ["Monday", "December", "21st", "10:52", "AM"]
+    },
+    "snowball-fight-team-formation-1": {
+        "title": "The Snowball Fight",
+        "text": "Liz says that you can choose one of each (starting from the left), and Liz will take the other. Who do you choose, your older sister (who's great at throwing) or your younger brother (who's tactical)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Older Sister",
+            "nextState": "snowball-fight-team-formation-2"
+        }, {
+            "label": "Younger Brother",
+            "nextState": "snowball-fight-team-formation-2"
+        }],
+        "time": ["Monday", "December", "21st", "10:53", "AM"]
+    },
+    "snowball-fight-team-formation-2": {
+        "title": "The Snowball Fight",
+        "text": "Who do you choose, your cousin (who's great at making snowballs) or your uncle (who's experienced)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Cousin",
+            "nextState": "snowball-fight-team-formation-3"
+        }, {
+            "label": "Uncle",
+            "nextState": "snowball-fight-team-formation-3"
+        }],
+        "time": ["Monday", "December", "21st", "10:54", "AM"]
+    },
+    "snowball-fight-team-formation-3": {
+        "title": "The Snowball Fight",
+        "text": "Who do you choose, your mom (who's a fast runner) or your dad (who's the camouflage master)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Mom",
+            "nextState": "snowball-fight-team-formation-4"
+        }, {
+            "label": "Dad",
+            "nextState": "snowball-fight-team-formation-4"
+        }],
+        "time": ["Monday", "December", "21st", "10:55", "AM"]
+    },
+    "snowball-fight-team-formation-4": {
+        "title": "The Snowball Fight",
+        "text": "Who do you choose, your older cousin (who's a great catcher) or your younger cousin (who's great at hiding)?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Older Cousin",
+            "nextState": "snowball-fight-start"
+        }, {
+            "label": "Younger Cousin",
+            "nextState": "snowball-fight-start"
+        }],
+        "time": ["Monday", "December", "21st", "10:56", "AM"]
+    },
+    "snowball-fight-start": {
+        "title": "The Snowball Fight",
+        "text": "You all decide to play in the yard. After building a fort to house each team's flag right before 11:30 AM, you all begin the yearly snowball fight.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-predicament-1"
+        }],
+        "time": ["Monday", "December", "21st", "11:29", "AM"]
+    },
+    "snowball-fight-predicament-1": {
+        "title": "The Snowball Fight",
+        "text": "Liz and the red team have used a very high level of strategy in order to eliminate the rest of your team. Every one of your members is down (& needs a revive) but you. What will you do?",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Surrender & Accept Defeat",
+            "nextState": "you-gave-up-1"
+        }, {
+            "label": "Stall for a Plan",
+            "nextState": "snowball-fight-predicament-2"
+        }],
+        "time": ["Monday", "December", "21st", "12:01", "PM"]
+    },
+    "you-gave-up-1": {
+        "title": "Ending: Lack of Perseverance",
+        "text": "Liz and the red team won the snowball fight, ruining your undefeated record.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-gave-up-2"
+        }],
+        "time": ["Monday", "December", "21st", "12:03", "PM"]
+    },
+    "you-gave-up-2": {
+        "title": "Ending: Lack of Perseverance",
+        "text": "Everything goes on like normal, except for the fact you wonder what would've happened if you persevered.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-gave-up-3"
+        }],
+        "time": ["Monday", "December", "21st", "1:02", "PM"]
+    },
+    "you-gave-up-3": {
+        "title": "Ending: Lack of Perseverance",
+        "text": "On Christmas Eve, in an envelope, holds the truth of what would've happened if you just kept going. But the opportunity was wasted...",
+        "theme": "reunion-day-theme",
+        "choices": [{ 
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Thursday", "December", "24th", "12:03", "PM"]
+    },
+    "snowball-fight-predicament-2": {
+        "title": "The Snowball Fight",
+        "text": "You stall by running, while you try to find a plan. Then, you see your only hope.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-predicament-3"
+        }],
+        "time": ["Monday", "December", "21st", "12:06", "PM"]
+    },
+    "snowball-fight-predicament-3": {
+        "title": "The Snowball Fight",
+        "text": "You race for the unguarded flag. Before the ones tailing you figure out your plan, you have the flag and are running towards your fort.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "snowball-fight-predicament-4"
+        }],
+        "time": ["Monday", "December", "21st", "12:08", "PM"]
+    },
+    "snowball-fight-predicament-4": {
+        "title": "The Snowball Fight",
+        "text": "In an absolute turn of events, your team wins, all because of you.",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "hot-chocolate-and-cookies"
+        }],
+        "time": ["Monday", "December", "21st", "12:10", "PM"]
+    },
+    "hot-chocolate-and-cookies": {
+        "title": "The Snowball Fight",
+        "text": "After the celebration, both teams go inside for hot chocolate and cookies. Your team goes first, as it was rightfully earned. After that is lunch!",
+        "theme": "snowball-fight-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-1"
+        }],
+        "time": ["Monday", "December", "21st", "12:42", "PM"]
+    },
+    "overhearing-1": {
+        "title": "Eavesdropping",
+        "text": "After lunch, you overhear a conversation about you. Do you listen in?",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "overhearing-2"
+        }, {
+            "label": "No",
+            "nextState": "conversation-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:12", "PM"]
+    },
+    "overhearing-2": {
+        "title": "Eavesdropping",
+        "text": "'He's a Schneeflocke,' said a voice. 'So you're saying he could stop Steve and protect the dynasty,' said another. 'Exactly,' said the first voice.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-3"
+        }],
+        "time": ["Monday", "December", "21st", "1:13", "PM"]
+    },
+    "overhearing-3": {
+        "title": "Eavesdropping",
+        "text": "The second voice said, 'And why would he believe you, someone he's never met before today?' The first voice replied, 'Don't worry about it, he'll believe me.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "overhearing-4"
+        }],
+        "time": ["Monday", "December", "21st", "1:15", "PM"]
+    },
+    "overhearing-4": {
+        "title": "Eavesdropping",
+        "text": "You hide as two people leave the room. You recognize one as your grandma, and you figure out that the other, thanks to your grandma's clue, is Liz.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "conversation-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:16", "PM"]
+    },
+    "conversation-1": {
+        "title": "The Conversation with Liz",
+        "text": "Not long after, Liz comes up to you and claims that you are a Schneeflocke. What do you do?",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Believe Her",
+            "nextState": "conversation-3"
+        }, {
+            "label": "Question Her",
+            "nextState": "conversation-2"
+        }, {
+            "label": "Don't Believe Her",
+            "nextState": "the-unadventurous-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:47", "PM"]
+    },
+    "the-unadventurous-1": {
+        "title": "The Conversation with Liz",
+        "text": "You state that you don't believe her. She then quietly says 'Ok' before leaving you.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-unadventurous-2"
+        }],
+        "time": ["Monday", "December", "21st", "1:49", "PM"]
+    },
+    "the-unadventurous-2": {
+        "title": "Ending: The Unadventurous",
+        "text": "As you struggle to fall asleep on Christmas Eve, you notice you haven't seen Liz since the conversation. You think about what could've happened if you were just a little bit more adventurous.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Thursday", "December", "24th", "9:54", "PM"]
+    },
+    "conversation-2": {
+        "title": "The Conversation with Liz",
+        "text": "Liz replies, 'You know about the paper. You are the only hope to stopping Steve.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Believe Her",
+            "nextState": "conversation-3"
+        }, {
+            "label": "Don't Believe Her",
+            "nextState": "the-unadventurous-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:48", "PM"]
+    },
+    "conversation-3": {
+        "title": "The Conversation with Liz",
+        "text": "Liz says, 'Meet me tomorrow at 5:00 AM in the yard. Bring only what you'll need for the next few days.'",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "doubts-about-conversation-1"
+        }],
+        "time": ["Monday", "December", "21st", "1:49", "PM"]
+    },
+    "doubts-about-conversation-1": {
+        "title": "The Night Before",
+        "text": "You think about the conversation as you lie down in bed.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "doubts-about-conversation-2"
+        }],
+        "time": ["Monday", "December", "21st", "9:49", "PM"]
+    },
+    "doubts-about-conversation-2": {
+        "title": "The Night Before",
+        "text": "You note that a rational person would not follow Liz's shady instructions. You note Liz could be trying to get revenge on you for the snowball fight. However, the mystery behind all of this intrigues you. Ruling out blindly listening to Liz, what do you do?",
+        "theme": "reunion-night-theme",
+        "choices": [ {
+            "label": "Listen but Have a Plan B",
+            "nextState": "doubts-about-conversation-3"
+        }, {
+            "label": "Don't Listen to Liz",
+            "nextState": "the-unadventurous-2"
+        }],
+        "time": ["Monday", "December", "21st", "9:49", "PM"]
+    },
+    "doubts-about-conversation-3": {
+        "title": "The Night Before",
+        "text": "You decide to put out cameras in the yard that'll display on every device around if you press a button on your homemade remote. You also create small stocks of snowballs hidden in the bushes. Before going to bed, you scan the area for any dangers.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-1"
+        }],
+        "time": ["Monday", "December", "21st", "11:28", "PM"]
+    },
+    "welcome-to-schneeflocke-1": {
+        "title": "Welcome to Schneeflocke",
+        "text": "You sneak out at 4:45 AM, in order to be more careful, and recheck that your plans will work.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-2"
+        }],
+        "time": ["Tuesday", "December", "22nd", "4:45", "AM"]
+    },
+    "welcome-to-schneeflocke-2": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Liz comes out and unlocks the old shed. Then, she starts looking for you. You then go back inside and act as if you just entered the yard.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-3"
+        }],
+        "time": ["Tuesday", "December", "22nd", "4:55", "AM"]
+    },
+    "welcome-to-schneeflocke-3": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Liz then invites you into the shed. You question it for a second, but then you remember that you've already checked the shed. Your cameras didn't detect any activity after you checked it, so you assume it's safe.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-4"
+        }],
+        "time": ["Tuesday", "December", "22nd", "4:57", "AM"]
+    },
+    "welcome-to-schneeflocke-4": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Liz enters in first; then, you enter. When you go in, you see a bright light. You keep on walking and then reach a snowy forest with a pair of footsteps. You follow the footsteps and reach the nearest settlement.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-5"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:12", "AM"]
+    },
+    "welcome-to-schneeflocke-5": {
+        "title": "Welcome to Schneeflocke",
+        "text": "'Welcome to Forest Settlement #37, John Schneeflocke,' said the guard. You have so many questions, so you catch up to Liz, on the other side of the gate.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "welcome-to-schneeflocke-6"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:13", "AM"]
+    },
+    "welcome-to-schneeflocke-6": {
+        "title": "Welcome to Schneeflocke",
+        "text": "Before you ask any questions, Liz answers them all: 'A magic portal. It only activates when permission comes from here, otherwise it's invisible. Every person in this settlement knows who you are... except for you. You haven't heard the full story about your identity. We're here to start planning for the battle.' You quietly follow Liz into the council room.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-1"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:15", "AM"]
+    },
+    "first-meeting-with-council-1": {
+        "title": "A Council Meeting",
+        "text": "Inside the room is a council. Liz goes in and says, 'My mission was successful. Next to me is John.' The chairman of the council says, 'What is John's plan for counteracting Steve the Terrible?' Liz replies, 'Ask him.'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-2"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:17", "AM"]
+    },
+    "first-meeting-with-council-2": {
+        "title": "A Council Meeting",
+        "text": "You reply, 'Let's be clear. I need to know exactly what's happening here before I do anything. Who are you all and what does Steve gain from attacking this dynasty?'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-3"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:18", "AM"]
+    },
+    "first-meeting-with-council-3": {
+        "title": "A Council Meeting",
+        "text": "The chairman says, 'Queen Winter XIV, alias Liz, why didn't you explain to John the gravity of this situation?' Liz responds, 'Sir Duckington and the rest of the council of advisors, I didn't have enough time to fully explain the situation, but I got most of the way there.'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-meeting-with-council-4"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:20", "AM"]
+    },
+    "first-meeting-with-council-4": {
+        "title": "A Council Meeting",
+        "text": "Liz then explains to you, 'First of all, those are my advisors. For your second question, Steve wants the riches, the resources, but most of all, the magic, like the portal you entered, of Schneeflocke.' You nod and then state, 'I'll need time to come up with a plan.'",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "frustration-transition"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:21", "AM"]
+    },
+    "frustration-transition": {
+        "title": "A Council Meeting",
+        "text": "You go to your cabin, which is absolutely wonderful. You sit down, hoping you have a plan in mind. But you don't, and you know it'll be a struggle to find a plan.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-1"
+        }],
+        "time": ["Tuesday", "December", "22nd", "5:28", "AM"]
+    },
+    "plan-formation-1": {
+        "title": "The Battle Plan",
+        "text": "You've thought for hours about a possible plan, but you have no ideas due to too much obscurity. You need to do something, but what do you do?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue Stressing Yourself Out",
+            "nextState": "plan-formation-stress-1"
+        }, {
+            "label": "Take a Nice Nap",
+            "nextState": "plan-formation-nap-1"
+        }, {
+            "label": "Take a Nice Break",
+            "nextState": "plan-formation-2"
+        }],
+        "time": ["Tuesday", "December", "22nd", "10:13", "AM"]
+    },
+    "plan-formation-stress-1": {
+        "title": "The Battle Plan",
+        "text": "You continue to work on a plan with ZERO breaks. You still have no ideas, and Steve strikes tomorrow morning. Before you can do anything else, you fall asleep.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-stress-2"
+        }],
+        "time": ["Wednesday", "December", "23rd", "10:13", "PM"]
+    },
+    "plan-formation-stress-2": {
+        "title": "The Imminent Defeat",
+        "text": "When you wake up, Steve and his army have surrounded you. You learn Schneeflocke has already lost, so what do you do?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Stay Loyal to Schneeflocke",
+            "nextState": "you-lost-ending-1"
+        }, {
+            "label": "Promise to Stay Out of This Forever",
+            "nextState": "you-lost-ending-2a"
+        }, {
+            "label": "Join Steve's Army",
+            "nextState": "you-lost-ending-3a"
+        }],
+        "time": ["Friday", "December", "25th", "2:34", "AM"]
+    },
+    "you-lost-ending-1": {
+        "title": "Ending: The Loyal Prisoner",
+        "text": "Steve orders to take you as a prisoner for life. You know you'll spend the rest of your days just waiting...",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "menu"
+        }],
+        "time": ["Friday", "December", "25th", "2:47", "AM"]
+    },
+    "you-lost-ending-2a": {
+        "title": "Ending: Back to Normal",
+        "text": "Steve lets you go and makes sure you will never, ever think of Schneeflocke again.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-lost-ending-2b"
+        }],
+        "time": ["Friday", "December", "25th", "3:47", "AM"]
+    },
+    "you-lost-ending-2b": {
+        "title": "Ending: Back to Normal",
+        "text": "Life goes on like normal, except you notice it never snows again.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "time-travel-possibility"
+        }],
+        "time": ["Saturday", "December", "26th", "12:13", "PM"]
+    },
+    "you-lost-ending-3a": {
+        "title": "Ending: The Traitor",
+        "text": "Steve says, 'How can I trust you?' You know two people that you can rat out.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Queen Winter, alias Liz",
+            "nextState": "you-lost-ending-3b"
+        }, {
+            "label": "Sir Duckington, Chairman of the Council of Advisors",
+            "nextState": "you-lost-ending-3c"
+        }],
+        "time": ["Friday", "December", "25th", "2:37", "AM"]
+    },
+    "you-lost-ending-3b": {
+        "title": "Ending: The Traitor",
+        "text": "You reveal Sir Duckington's hiding spot. Steve still doesn't trust you, so you must rat out Liz.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "you-lost-ending-3c"
+        }],
+        "time": ["Friday", "December", "25th", "2:39", "AM"]
+    },
+    "you-lost-ending-3c": {
+        "title": "Ending: The Traitor",
+        "text": "You reveal Liz's hiding spot. Steve trusts you, so you join his army as a Major.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "menu"
+        }],
+        "time": ["Friday", "December", "25th", "2:41", "AM"]
+    },
+    "plan-formation-nap-1": {
+        "title": "The Battle Plan",
+        "text": "You can't go to sleep yourself. You notice a sleep potion on a shelf, said to 'help with sleeping'. Do you drink it?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "plan-formation-stress-2"
+        }, {
+            "label": "No",
+            "nextState": "plan-formation-2"
+        }],
+        "time": ["Wednesday", "December", "23rd", "10:43", "AM"]
+    },
+    "plan-formation-2": {
+        "title": "The Battle Plan",
+        "text": "You have a good meal, and then you go for a walk. You see Liz also walking in the distance. Do you chat with her about your true identity?",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Yes",
+            "nextState": "plan-formation-story-1"
+        }, {
+            "label": "No",
+            "nextState": "plan-formation-3"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:03", "AM"]
+    },
+    "plan-formation-story-1": {
+        "title": "Your True Identity",
+        "text": "You go up to Liz and ask, 'You told me I don't fully know who I am. Could I know?' Liz says, 'Let me tell you the story.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-story-2"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:05", "AM"]
+    },
+    "plan-formation-story-2": {
+        "title": "Your True Identity",
+        "text": "'I was born to King Robert VII & Queen Winter XIII. However, danger led them to flee the throne into a place nobody knows of, accidentally leaving me and my younger brother. To safeguard my brother, they put him with my uncle & aunt, while I stayed the monarch.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-story-3"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:06", "AM"]
+    },
+    "plan-formation-story-3": {
+        "title": "Your True Identity",
+        "text": "'Then, Steve the Terrible announced he would attack on the afternoon of Christmas Eve. I, in desperate need of an ally, had to go to my grandparents to convince them to bring my younger brother. I then had to convince my brother, which I also did successfully.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-story-4"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:09", "AM"]
+    },
+    "plan-formation-story-4": {
+        "title": "Your True Identity",
+        "text": "You say, 'You're my sister?' Liz replied, 'Yes, I am.' After a moment of silence, your sister asks, 'What's the plan?' You reply, 'I'll need to study up on neowinter tactics, so I'll be heading to the library after this.'",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-3"
+        }],
+        "time": ["Wednesday", "December", "23rd", "11:10", "AM"]
+    },
+    "plan-formation-3": {
+        "title": "The Battle Plan",
+        "text": "You research for hours in the library about neowinter tactics, taking healthy breaks, until you have an idea. You work on it, and then you are ready for the battle. You inform the army to get ready, and then you sleep as you get on the way towards Schneeflocke's capital.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "plan-formation-4"
+        }],
+        "time": ["Wednesday", "December", "23rd", "7:12", "PM"]
+    },
+    "plan-formation-4": {
+        "title": "The Battle Plan",
+        "text": "You wake up early as Liz wants to talk to you about the history of Schneeflocke's capital, which doesn't have a name (long story, maybe later). When the driver says, 'We're here', both of you hop off, ready for final preparations.",
+        "theme": "snowy-forest-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "final-battle-preparation-1"
+        }],
+        "time": ["Thursday", "December", "24th", "6:12", "AM"]
+    },
+    "final-battle-preparation-1": {
+        "title": "Final Preparations",
+        "text": " Last year, you would've drank some hot chocolate sitting by the Christmas tree, talking with family. This year, you go over battle plans, making sure Steve would not win.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "final-battle-preparation-2"
+        }],
+        "time": ["Thursday", "December", "24th", "8:21", "AM"]
+    },
+    "final-battle-preparation-2": {
+        "title": "Final Preparations",
+        "text": "You and Liz make sure that everyone understands the plan, using neowinter tactics Steve the Terrible has no idea about to protect Schneeflocke.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "final-battle-preparation-3"
+        }],
+        "time": ["Thursday", "December", "24th", "9:19", "AM"]
+    },
+    "final-battle-preparation-3": {
+        "title": "Final Preparations",
+        "text": "'There comes Steve,' says the commander of the army. And you know that entering war will be torture for your opposition.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "battle-1"
+        }],
+        "time": ["Thursday", "December", "24th", "10:59", "AM"]
+    },
+    "battle-1": {
+        "title": "The Battle of the Eve",
+        "text": "After hours of you all dominating, Steve and his army finally adapts to the tactics. Even though their army is now just a third of yours, all your attacks are useless. What do you do?",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Use Plan B => Very VERY High Danger",
+            "nextState": "battle-2b"
+        }, {
+            "label": "Adapt to their Adaptations",
+            "nextState": "battle-2a"
+        }, {
+            "label": "Do Nothing",
+            "nextState": "battle-lost-1"
+        }],
+        "time": ["Thursday", "December", "24th", "3:12", "PM"]
+    },
+    "battle-lost-1": {
+        "title": "The Battle of the Eve",
+        "text": "Without your army adapting, Steve infiltrated easily into Schneeflocke's core. Queen Winter & Sir Duckington fled without you, so you go on the run to find them. After you do, the three of y'all decide to split up and hide in spots each of y'all knows. Steve has now found you, and gives you three options.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Be His Prisoner",
+            "nextState": "you-lost-ending-1"
+        }, {
+           "label": "Leave Schneeflocke Forever",
+            "nextState": "you-lost-ending-2a" 
+        }, {
+           "label": "Betray Schneeflocke & Join His Army",
+            "nextState": "you-lost-ending-3a" 
+        }],
+        "time": ["Friday", "December", "25th", "2:33", "AM"]
+    },
+    "battle-2a": {
+        "title": "The Battle of the Eve",
+        "text": "Adapting is not enough. Steve's army still stands, strong against your attacks. You only have two options.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Use Plan B => Very VERY High Danger",
+            "nextState": "battle-2b"
+        }, {
+            "label": "Do Nothing",
+            "nextState": "battle-lost-1"
+        }],
+        "time": ["Thursday", "December", "24th", "3:43", "PM"]
+    },
+    "battle-2b": {
+        "title": "The Battle of the Eve",
+        "text": "You have chosen Plan B, right? Your advisors warn you for a bit, making sure you're aware this means your goal is to destroy the opposition, not protect Schneeflocke.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Yes, I Will Take the Risk",
+            "nextState": "battle-3"
+        }, {
+            "label": "No, I'll Back Out",
+            "nextState": "battle-lost-1"
+        }],
+        "time": ["Thursday", "December", "24th", "4:03", "PM"]
+    },
+    "battle-3": {
+        "title": "The Battle of the Eve",
+        "text": "Only 15 percent of your army stayed at Schneeflocke, while the other 85 percent went to Stevenmaa, Steve the Terrible's dynasty. Basically, Stevenmaa is now the army's main objective.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "battle-4"
+        }],
+        "time": ["Thursday", "December", "24th", "4:12", "PM"]
+    },
+    "battle-4": {
+        "title": "The Battle of the Eve",
+        "text": "As you wait, trying to stall Steve and his army, Stevenmaa falls due to their weak protection. Steve's bad allocation of resources led you to basically win.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "battle-5"
+        }],
+        "time": ["Thursday", "December", "24th", "5:03", "PM"]
+    },
+    "battle-5": {
+        "title": "The Battle of the Eve",
+        "text": "You announce to Steve, 'We win. Stevenmaa has fallen!' Schneeflocke celebrates as the last of Stevenmaa's army falls under Queen Winter's rule.",
+        "theme": "snowball-battle-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-1"
+        }],
+        "time": ["Thursday", "December", "24th", "5:05", "PM"]
+    },
+    "the-good-ending-1": {
+        "title": "Ending: The Good One",
+        "text": "To celebrate, Liz holds a grand party, invites the rest of the family (who now know about Schneeflocke). As you look at your 'parents', who are actually your uncle & aunt, you wonder where your real parents are.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-2"
+        }],
+        "time": ["Thursday", "December", "24th", "7:04", "PM"]
+    },
+    "the-good-ending-2": {
+        "title": "Ending: The Good One",
+        "text": "Liz invites you to stay as King John (the First, co-monarch), but you reject the offer and say that you want to finish your studies before taking your full duty as King John.",
+        "theme": "schneeflocke-dynasty-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-3"
+        }],
+        "time": ["Thursday", "December", "24th", "7:46", "PM"]
+    },
+    "the-good-ending-3": {
+        "title": "Ending: The Good One",
+        "text": "You all return home, along with Liz (just for a day, though) and go to bed, excited for Christmas.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-4"
+        }],
+        "time": ["Thursday", "December", "24th", "9:12", "PM"]
+    },
+    "the-good-ending-4": {
+        "title": "Ending: The Good One",
+        "text": "When you wake up, it's time to open your present! You get exactly what you wished for.",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-5"
+        }],
+        "time": ["Friday", "December", "25th", "7:16", "AM"]
+    },
+    "the-good-ending-5": {
+        "title": "Ending: The Good One",
+        "text": "After a long, fun Christmas day (with Cousin Nick pranking everyone with reverse psychology, like the guy he is), you go to bed. Before sleeping, you have a wish to find your real parents.",
+        "theme": "reunion-night-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-6"
+        }],
+        "time": ["Friday", "December", "25th", "9:43", "PM"]
+    },
+    "the-good-ending-6": {
+        "title": "Ending: The Good One",
+        "text": "As you say goodbye a few days before break ends, you review the events of break (specifically before Christmas, as that was more interesting).",
+        "theme": "reunion-day-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-7"
+        }],
+        "time": ["Saturday", "January", "2nd", "6:13", "AM"]
+    },
+    "the-good-ending-7": {
+        "title": "Ending: The Good One",
+        "text": "Before school starts for the new year, you sit there, just thinking. You're probably not going to experience another break like this year, but who knows?",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "the-good-ending-8"
+        }],
+        "time": ["Monday", "January", "4th", "8:03", "AM"]
+    },
+    "the-good-ending-8": {
+        "title": "Ending: The Good One",
+        "text": "You go through your first day of school after winter break. As you remember standing there, right at the start of winter break, you think about how winter break changed your life once again... and how next year could possibly match this...",
+        "theme": "school-theme",
+        "choices": [{
+            "label": "The End",
+            "nextState": "menu"
+        }],
+        "time": ["Monday", "January", "4th", "3:35", "PM"]
+    }
+}

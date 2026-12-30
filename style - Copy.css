@@ -1,0 +1,115 @@
+body {
+  background-color:#ffffff;
+  color:#121212;
+  font-family: "Press Start 2P", monospace;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  box-sizing: border-box;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+body.school-theme {
+  background-color: #3b0702;
+  color: #f8fafc;
+}
+
+body.road-theme {
+  background-color: #292524;
+  color: #c7a726;
+}
+
+body.home-theme {
+  background-color: #373b38;
+  color: #a9b0b8;
+}
+
+body.chick-fil-a-theme {
+  background-color: #e51636;
+  color: #ffffff;
+}
+
+body.mc-donalds-theme {
+  background-color: #db0007;
+  color: #ffbc0d;
+}
+
+body.hot-chocolate-theme {
+  background-color: #3D2622;
+  color: #EEE6D8;
+}
+
+body.hotel-theme {
+  background-color: #1A1A1A;
+  color: #E9DFCC;
+}
+
+body.reunion-day-theme {
+  background-color: #F5E5D7;
+  color: #C66B4B;
+}
+
+body.reunion-night-theme {
+  background-color: #1B1413;
+  color: #E28B6B;
+}
+
+body.snowball-fight-theme {
+  background-color: #E3E9E8;
+  color: #000563;
+}
+
+body.schneeflocke-dynasty-theme {
+  background-color: #1E3A5F;
+  color: #A5D8FF;
+}
+
+body.snowy-forest-theme {
+  background-color: #0F2036;
+  color: #E6F2FF;
+}
+
+body.snowball-battle-theme {
+  background-color: #ECE7E7;
+  color: #C62828;
+}
+
+a {
+  text-decoration: none;
+}
+
+.button {
+  appearance: none;
+  background:#2C4E72;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-family: "VT323", monospace;
+  font-size: 1rem;
+  color:#ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+
+.button:hover {
+  opacity: 0.75;
+}
+
+.button:focus-visible {
+  outline: 2px solid#0F331A;
+  outline-offset: 4px;
+}
+
+#scene-time {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 0.9rem;
+  text-align: right;
+}
