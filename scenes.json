@@ -68,9 +68,19 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "first-day-at-home"
+            "nextState": "transition-to-trip"
         }],
         "time": ["Friday", "December", "18th", "3:39", "PM"]
+    },
+    "transition-to-trip": {
+        "title": "The Start of Winter Break",
+        "text": "After having hto chocolate and watching a movice, you go to sleep, ready for the break ahead of you.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "first-day-at-home"
+        }],
+        "time": ["Friday", "December", "18th", "7:52", "PM"]
     },
     "first-day-at-home": {
         "title": "Getting Ready for the Road",
@@ -145,7 +155,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "third-way-there"
+            "nextState": "road-trip-transition-1"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
@@ -155,7 +165,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "third-way-there"
+            "nextState": "road-trip-transition-1"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
@@ -165,7 +175,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "third-way-there"
+            "nextState": "road-trip-transition-1"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
@@ -175,7 +185,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "third-way-there"
+            "nextState": "road-trip-transition-1"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
@@ -207,7 +217,7 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "third-way-there"
+            "nextState": "road-trip-transition-1"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
     },
@@ -217,9 +227,19 @@
         "theme": "road-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "third-way-there"
+            "nextState": "road-trip-transition-1"
         }],
         "time": ["Saturday", "December", "19th", "8:39", "AM"]
+    },
+    "road-trip-transition-1": {
+        "title": "On the Road",
+        "text": "As you quietly wait, you look outside at the beatiful winter scenery. You appreciate the splendid view.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "third-way-there"
+        }],
+        "time": ["Saturday", "December", "19th", "10:41", "AM"]
     },
     "third-way-there": {
         "title": "On the Road",
@@ -318,7 +338,7 @@
         "theme": "hot-chocolate-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "road-trip-stretch-vote"
+            "nextState": "road-trip-transition-2"
         }],
         "time": ["Saturday", "December", "19th", "3:06", "PM"]
     },
@@ -334,7 +354,7 @@
             "nextState": "hot-chocolate-4"
         }, {
             "label": "Do Nothing",
-            "nextState": "road-trip-stretch-vote"
+            "nextState": "road-trip-transition-2"
         }],
         "time": ["Saturday", "December", "19th", "2:43", "PM"]
     },
@@ -344,7 +364,7 @@
         "theme": "hot-chocolate-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "road-trip-stretch-vote"
+            "nextState": "road-trip-transition-2"
         }],
         "time": ["Saturday", "December", "19th", "3:12", "PM"]
     },
@@ -357,6 +377,16 @@
             "nextState": "hot-chocolate-1"
         }],
         "time": ["Saturday", "December", "19th", "2:45", "PM"]
+    },
+    "road-trip-transition-2": {
+        "title": "On the Road",
+        "text": "The sun start to fade in the sky, along with the moon rising. The family starts getting tired, and decides to take a vote in a few hours whether to stop or keep going.",
+        "theme": "hot-chocolate-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "road-trip-stretch-vote"
+        }],
+        "time": ["Saturday", "December", "19th", "5:43", "PM"]
     },
     "road-trip-stretch-vote": {
         "title": "On the Road",
@@ -397,9 +427,19 @@
         "theme": "hotel-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "route-change-arises"
+            "nextState": "road-trip-transition-3a"
         }],
         "time": ["Sunday", "December", "20th", "6:24", "AM"]
+    },
+    "road-trip-transition-3a": {
+        "title": "On the Road",
+        "text": "The whole family is glad they got a good night's sleep, and y'all talk about what could've happeend if you voted differently.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-arises"
+        }],
+        "time": ["Sunday", "December", "20th", "9:24", "AM"]
     },
     "four-hours-on-sunday-1": {
         "title": "On the Road",
@@ -427,9 +467,19 @@
         "theme": "hotel-theme",
         "choices": [{
             "label": "Continue",
-            "nextState": "route-change-arises"
+            "nextState": "road-trip-transition-3b"
         }],
         "time": ["Sunday", "December", "20th", "11:23", "AM"]
+    },
+    "road-trip-transition-3b": {
+        "title": "On the Road",
+        "text": "Everybody's cranky, and you wish you chose differently last night.",
+        "theme": "road-theme",
+        "choices": [{
+            "label": "Continue",
+            "nextState": "route-change-arises"
+        }],
+        "time": ["Sunday", "December", "20th", "12:31", "AM"]
     },
     "route-change-arises": {
         "title": "On the Road",
